@@ -46,7 +46,7 @@ The dataset encompasses extensive global restaurant data, including:
 
 ## 📂 Repository Structure
 
-* `Zomato Restaurant Analysis`: This contains a master Google Spreadsheet link containing the raw dataset, cleaned dataset, calculation sheets, pivot tables, and the final interactive dashboard.
+* `Zomato Restaurant Analysis`: This contains a master Google Spreadsheet link containing the raw dataset, cleaned dataset, calculation sheets, pivot tables, and the final interactive dashboard. (https://docs.google.com/spreadsheets/d/1qDGaRQYCH5RzVNK1lbbnInzUr_NdTm97l8Wsm_EcIHQ/edit?usp=sharing)
 * `Zomato Restaurant Analysis-Shreyash Final.pptx`: A high-level slide deck summarizing the top 5 expansion markets and the methodology behind the Opportunity Score.
 * `Zomato Restaurant Analysis-Shreyash Final.docx`: A detailed written report breaking down the EDA process, the mathematics behind the Opportunity Score, and strategic recommendations.
 
