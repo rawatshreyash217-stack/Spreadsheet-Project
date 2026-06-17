@@ -4,6 +4,8 @@
 
 This project involves a comprehensive Exploratory Data Analysis (EDA) of a massive Zomato dataset comprising **~50K+ restaurant records across 15 countries**. The primary objective is to transform raw geographical and customer feedback data into actionable intelligence for strategic market expansion. By engineering a custom scoring model, this project prescribes data-driven, country-level restaurant expansion strategies to key stakeholders.
 
+<img width="1127" height="816" alt="Screenshot 2026-02-02 001018" src="https://github.com/user-attachments/assets/2698a657-6215-4611-b46a-562ca99b6b40" />
+
 ## 🛠️ Tech Stack & Skills Demonstrated
 
 * **Tool:** Microsoft Excel
